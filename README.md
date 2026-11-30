@@ -15,9 +15,9 @@
 
 ### `// about`
 
-Full Stack Software Engineer based in **Rivne, Ukraine**, focused on designing and building reliable, scalable software from architecture to production.
+Full Stack &amp; DevOps Engineer based in **Rivne, Ukraine**, focused on designing, building, and operating scalable software products from architecture to cloud infrastructure.
 
-I work across the full lifecycle of modern web applications — combining robust **.NET / C#** backends and data systems with clean, responsive **TypeScript** frontends. I care deeply about maintainable architecture, developer experience, and turning complex product requirements into polished, high-performing solutions.
+I work end-to-end across **.NET** backends, modern **TypeScript / React** interfaces, **AWS** infrastructure automated with **Terraform** and **Helm**, and AI-powered workflows built on **Local LLMs** and vector databases (**Qdrant**, **pgvector**).
 
 ---
 
@@ -25,9 +25,10 @@ I work across the full lifecycle of modern web applications — combining robust
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Backend & Cloud** | ![C# & .NET](https://img.shields.io/badge/C%23%20%2F%20.NET-0f172a?style=for-the-badge&logo=dotnet&logoColor=818cf8) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0f172a?style=for-the-badge&logo=postgresql&logoColor=60a5fa) ![Azure](https://img.shields.io/badge/Azure-Cloud-0f172a?style=for-the-badge&labelColor=0284c7) |
-| **Frontend & UI** | ![TypeScript](https://img.shields.io/badge/TypeScript-0f172a?style=for-the-badge&logo=typescript&logoColor=38bdf8) ![JavaScript](https://img.shields.io/badge/JavaScript-0f172a?style=for-the-badge&logo=javascript&logoColor=facc15) ![React](https://img.shields.io/badge/React-0f172a?style=for-the-badge&logo=react&logoColor=38bdf8) ![Angular](https://img.shields.io/badge/Angular-0f172a?style=for-the-badge&logo=angular&logoColor=f87171) ![Redux](https://img.shields.io/badge/Redux-0f172a?style=for-the-badge&logo=redux&logoColor=a855f7) |
-| **Styling & Tooling** | ![HTML5](https://img.shields.io/badge/HTML5-0f172a?style=for-the-badge&logo=html5&logoColor=fb923c) ![CSS3](https://img.shields.io/badge/CSS3-0f172a?style=for-the-badge&logo=css&logoColor=38bdf8) ![Sass](https://img.shields.io/badge/Sass-0f172a?style=for-the-badge&logo=sass&logoColor=f472b6) ![Bootstrap](https://img.shields.io/badge/Bootstrap-0f172a?style=for-the-badge&logo=bootstrap&logoColor=a78bfa) ![Webpack](https://img.shields.io/badge/Webpack-0f172a?style=for-the-badge&logo=webpack&logoColor=7dd3fc) ![Babel](https://img.shields.io/badge/Babel-0f172a?style=for-the-badge&logo=babel&logoColor=fde047) |
+| **Backend & Data** | ![C# & .NET](https://img.shields.io/badge/C%23%20%2F%20.NET-0f172a?style=for-the-badge&logo=dotnet&logoColor=818cf8) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0f172a?style=for-the-badge&logo=postgresql&logoColor=60a5fa) |
+| **DevOps & Cloud** | ![AWS](https://img.shields.io/badge/AWS-Cloud-0f172a?style=for-the-badge&labelColor=d97706) ![Terraform](https://img.shields.io/badge/Terraform-0f172a?style=for-the-badge&logo=terraform&logoColor=a78bfa) ![Helm](https://img.shields.io/badge/Helm-0f172a?style=for-the-badge&logo=helm&logoColor=38bdf8) ![Kubernetes](https://img.shields.io/badge/Kubernetes-0f172a?style=for-the-badge&logo=kubernetes&logoColor=60a5fa) ![Docker](https://img.shields.io/badge/Docker-0f172a?style=for-the-badge&logo=docker&logoColor=38bdf8) |
+| **AI & Vector Search** | ![Local LLMs](https://img.shields.io/badge/Local%20LLMs-0f172a?style=for-the-badge&logo=ollama&logoColor=e2e8f0) ![Qdrant](https://img.shields.io/badge/Qdrant-Vector%20DB-0f172a?style=for-the-badge&labelColor=e11d48) ![pgvector](https://img.shields.io/badge/pgvector-0f172a?style=for-the-badge&logo=postgresql&logoColor=34d399) |
+| **Frontend & UI** | ![TypeScript](https://img.shields.io/badge/TypeScript-0f172a?style=for-the-badge&logo=typescript&logoColor=38bdf8) ![React](https://img.shields.io/badge/React-0f172a?style=for-the-badge&logo=react&logoColor=38bdf8) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0f172a?style=for-the-badge&logo=tailwindcss&logoColor=38bdf8) ![Magic UI](https://img.shields.io/badge/Magic-UI-0f172a?style=for-the-badge&labelColor=8b5cf6) ![Angular](https://img.shields.io/badge/Angular-0f172a?style=for-the-badge&logo=angular&logoColor=f87171) ![Redux](https://img.shields.io/badge/Redux-0f172a?style=for-the-badge&logo=redux&logoColor=a855f7) |
 
 ---
 
