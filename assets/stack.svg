@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 286" width="900" height="286" role="img" aria-label="Tech Stack — Artem Voitovych">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1c"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0b1120"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.38"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.35"/>
+    </linearGradient>
+    <radialGradient id="glowTR" cx="88%" cy="12%" r="48%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBL" cx="12%" cy="88%" r="48%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.11"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect x="1" y="1" width="898" height="284" rx="18" ry="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#clip)">
+    <rect width="900" height="286" fill="url(#bg)"/>
+    <rect width="900" height="286" fill="url(#dots)"/>
+    <rect width="900" height="286" fill="url(#glowTR)"/>
+    <rect width="900" height="286" fill="url(#glowBL)"/>
+
+    <!-- Header Pill -->
+    <rect x="32" y="22" width="142" height="24" rx="12" fill="#111c33" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="48" cy="34" r="3.5" fill="#818cf8"/>
+    <text x="60" y="38" class="mono" font-size="11" font-weight="600" fill="#cbd5e1" letter-spacing="1">// TECH STACK</text>
+
+    <!-- Bento Grid: 2x2 -->
+
+    <!-- Card 1: Backend & Data -->
+    <g transform="translate(32, 60)">
+      <rect width="410" height="94" rx="12" fill="#070b14" fill-opacity="0.85" stroke="#1e293b" stroke-width="1"/>
+      <rect x="16" y="0" width="90" height="2" rx="1" fill="#818cf8"/>
+      <text x="18" y="26" class="mono" font-size="11" font-weight="700" fill="#c7d2fe" letter-spacing="0.8">BACKEND &amp; DATA</text>
+
+      <g transform="translate(18, 42)">
+        <rect x="0" y="0" width="76" height="28" rx="7" fill="#1e1b4b" stroke="#818cf8" stroke-opacity="0.35" stroke-width="1"/>
+        <text x="38" y="18" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#e0e7ff">C# / .NET</text>
+
+        <rect x="84" y="0" width="96" height="28" rx="7" fill="#0f2942" stroke="#60a5fa" stroke-opacity="0.35" stroke-width="1"/>
+        <text x="132" y="18" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#bfdbfe">PostgreSQL</text>
+
+        <rect x="188" y="0" width="84" height="28" rx="7" fill="#111827" stroke="#475569" stroke-opacity="0.5" stroke-width="1"/>
+        <text x="230" y="18" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#cbd5e1">ASP.NET</text>
+
+        <rect x="280" y="0" width="94" height="28" rx="7" fill="#111827" stroke="#475569" stroke-opacity="0.5" stroke-width="1"/>
+        <text x="327" y="18" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#cbd5e1">REST / gRPC</text>
+      </g>
+    </g>
+
+    <!-- Card 2: DevOps & Cloud -->
+    <g transform="translate(458, 60)">
+      <rect width="410" height="94" rx="12" fill="#070b14" fill-opacity="0.85" stroke="#1e293b" stroke-width="1"/>
+      <rect x="16" y="0" width="90" height="2" rx="1" fill="#38bdf8"/>
+      <text x="18" y="26" class="mono" font-size="11" font-weight="700" fill="#7dd3fc" letter-spacing="0.8">DEVOPS &amp; CLOUD</text>
+
+      <g transform="translate(18, 42)">
+        <rect x="0" y="0" width="54" height="28" rx="7" fill="#2c1d07" stroke="#f59e0b" stroke-opacity="0.4" stroke-width="1"/>
+        <text x="27" y="18" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#fde68a">AWS</text>
+
+        <rect x="62" y="0" width="88" height="28" rx="7" fill="#1e1b4b" stroke="#a78bfa" stroke-opacity="0.38" stroke-width="1"/>
+        <text x="106" y="18" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#ddd6fe">Terraform</text>
+
+        <rect x="158" y="0" width="58" height="28" rx="7" fill="#0f2942" stroke="#38bdf8" stroke-opacity="0.38" stroke-width="1"/>
+        <text x="187" y="18" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#bae6fd">Helm</text>
+
+        <rect x="224" y="0" width="66" height="28" rx="7" fill="#0f2942" stroke="#60a5fa" stroke-opacity="0.35" stroke-width="1"/>
+        <text x="257" y="18" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#bfdbfe">K8s</text>
+
+        <rect x="298" y="0" width="74" height="28" rx="7" fill="#0f2942" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+        <text x="335" y="18" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#bae6fd">Docker</text>
+      </g>
+    </g>
+
+    <!-- Card 3: AI & Vector Search -->
+    <g transform="translate(32, 168)">
+      <rect width="410" height="94" rx="12" fill="#070b14" fill-opacity="0.85" stroke="#1e293b" stroke-width="1"/>
+      <rect x="16" y="0" width="90" height="2" rx="1" fill="#34d399"/>
+      <text x="18" y="26" class="mono" font-size="11" font-weight="700" fill="#6ee7b7" letter-spacing="0.8">AI &amp; VECTOR SEARCH</text>
+
+      <g transform="translate(18, 42)">
+        <rect x="0" y="0" width="98" height="28" rx="7" fill="#062c22" stroke="#34d399" stroke-opacity="0.4" stroke-width="1"/>
+        <text x="49" y="18" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#a7f3d0">Local LLMs</text>
+
+        <rect x="106" y="0" width="72" height="28" rx="7" fill="#2d0c1a" stroke="#f43f5e" stroke-opacity="0.4" stroke-width="1"/>
+        <text x="142" y="18" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#fecdd3">Qdrant</text>
+
+        <rect x="186" y="0" width="84" height="28" rx="7" fill="#062c22" stroke="#34d399" stroke-opacity="0.35" stroke-width="1"/>
+        <text x="228" y="18" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#6ee7b7">pgvector</text>
+
+        <rect x="278" y="0" width="96" height="28" rx="7" fill="#111827" stroke="#475569" stroke-opacity="0.5" stroke-width="1"/>
+        <text x="326" y="18" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#cbd5e1">Embeddings</text>
+      </g>
+    </g>
+
+    <!-- Card 4: Frontend & UI -->
+    <g transform="translate(458, 168)">
+      <rect width="410" height="94" rx="12" fill="#070b14" fill-opacity="0.85" stroke="#1e293b" stroke-width="1"/>
+      <rect x="16" y="0" width="90" height="2" rx="1" fill="#c084fc"/>
+      <text x="18" y="26" class="mono" font-size="11" font-weight="700" fill="#e9d5ff" letter-spacing="0.8">FRONTEND &amp; UI</text>
+
+      <g transform="translate(18, 42)">
+        <rect x="0" y="0" width="90" height="28" rx="7" fill="#0f2942" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+        <text x="45" y="18" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#bae6fd">TypeScript</text>
+
+        <rect x="98" y="0" width="60" height="28" rx="7" fill="#0f2942" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+        <text x="128" y="18" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#7dd3fc">React</text>
+
+        <rect x="166" y="0" width="80" height="28" rx="7" fill="#082f49" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1"/>
+        <text x="206" y="18" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#7dd3fc">Tailwind</text>
+
+        <rect x="254" y="0" width="76" height="28" rx="7" fill="#2e1065" stroke="#c084fc" stroke-opacity="0.4" stroke-width="1"/>
+        <text x="292" y="18" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#f3e8ff">Magic UI</text>
+
+        <rect x="338" y="0" width="44" height="28" rx="7" fill="#111827" stroke="#475569" stroke-opacity="0.5" stroke-width="1"/>
+        <text x="360" y="18" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#cbd5e1">NG</text>
+      </g>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="898" height="284" rx="18" ry="18" fill="none" stroke="url(#border)" stroke-width="1.3"/>
+</svg>
