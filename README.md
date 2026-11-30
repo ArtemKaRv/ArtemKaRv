@@ -15,9 +15,9 @@
 
 ### `// about`
 
-Full Stack Software Engineer based in **Rivne, Ukraine**, building reliable web platforms and backend services with **.NET / C#** and modern **TypeScript** ecosystems.
+Full Stack Software Engineer based in **Rivne, Ukraine**, focused on designing and building reliable, scalable software from architecture to production.
 
-Outside of day-to-day product engineering, I enjoy digging into **low-level C**, **embedded systems**, and **automotive infotainment** — bringing features like CarPlay, Virtual Cockpit navigation, and HUD projection to Audi MHI2Q head units.
+I work across the full lifecycle of modern web applications — combining robust **.NET / C#** backends and data systems with clean, responsive **TypeScript** frontends. I care deeply about maintainable architecture, developer experience, and turning complex product requirements into polished, high-performing solutions.
 
 ---
 
@@ -25,7 +25,7 @@ Outside of day-to-day product engineering, I enjoy digging into **low-level C**,
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Backend & Systems** | ![C# & .NET](https://img.shields.io/badge/C%23%20%2F%20.NET-0f172a?style=for-the-badge&logo=dotnet&logoColor=818cf8) ![C](https://img.shields.io/badge/C-0f172a?style=for-the-badge&logo=c&logoColor=38bdf8) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0f172a?style=for-the-badge&logo=postgresql&logoColor=60a5fa) ![Azure](https://img.shields.io/badge/Azure-Cloud-0f172a?style=for-the-badge&labelColor=0284c7) |
+| **Backend & Cloud** | ![C# & .NET](https://img.shields.io/badge/C%23%20%2F%20.NET-0f172a?style=for-the-badge&logo=dotnet&logoColor=818cf8) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0f172a?style=for-the-badge&logo=postgresql&logoColor=60a5fa) ![Azure](https://img.shields.io/badge/Azure-Cloud-0f172a?style=for-the-badge&labelColor=0284c7) |
 | **Frontend & UI** | ![TypeScript](https://img.shields.io/badge/TypeScript-0f172a?style=for-the-badge&logo=typescript&logoColor=38bdf8) ![JavaScript](https://img.shields.io/badge/JavaScript-0f172a?style=for-the-badge&logo=javascript&logoColor=facc15) ![React](https://img.shields.io/badge/React-0f172a?style=for-the-badge&logo=react&logoColor=38bdf8) ![Angular](https://img.shields.io/badge/Angular-0f172a?style=for-the-badge&logo=angular&logoColor=f87171) ![Redux](https://img.shields.io/badge/Redux-0f172a?style=for-the-badge&logo=redux&logoColor=a855f7) |
 | **Styling & Tooling** | ![HTML5](https://img.shields.io/badge/HTML5-0f172a?style=for-the-badge&logo=html5&logoColor=fb923c) ![CSS3](https://img.shields.io/badge/CSS3-0f172a?style=for-the-badge&logo=css&logoColor=38bdf8) ![Sass](https://img.shields.io/badge/Sass-0f172a?style=for-the-badge&logo=sass&logoColor=f472b6) ![Bootstrap](https://img.shields.io/badge/Bootstrap-0f172a?style=for-the-badge&logo=bootstrap&logoColor=a78bfa) ![Webpack](https://img.shields.io/badge/Webpack-0f172a?style=for-the-badge&logo=webpack&logoColor=7dd3fc) ![Babel](https://img.shields.io/badge/Babel-0f172a?style=for-the-badge&logo=babel&logoColor=fde047) |
 
