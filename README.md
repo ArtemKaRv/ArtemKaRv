@@ -17,13 +17,6 @@
 
 <br/><br/>
 
-<p>
-  <a href="https://github.com/ArtemKaRv/mib2q-carplay-rgi"><img src="./assets/card-mib2q-rgi.svg" alt="mib2q-carplay-rgi" width="49%" /></a>
-  <a href="https://github.com/ArtemKaRv/mib2q-carplay"><img src="./assets/card-mib2q.svg" alt="mib2q-carplay" width="49%" /></a>
-</p>
-
-<br/>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArtemKaRv/ArtemKaRv/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArtemKaRv/ArtemKaRv/output/github-contribution-grid-snake.svg" />
